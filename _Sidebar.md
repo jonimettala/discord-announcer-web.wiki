@@ -1,0 +1,1 @@
+[Change Log](https://github.com/jonimettala/discord-announcer-web/releases)
